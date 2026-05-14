@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 钱包图标 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,36c-9.94,0,-18,8.06,-18,18s8.06,18,18,18s18,-8.06,18,-18S63.94,36,54,36zM54,64c-5.52,0,-10,-4.48,-10,-10s4.48,-10,10,-10s10,4.48,10,10S59.52,64,54,64z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,38h-8c-2.21,0,-4,1.79,-4,4v36c0,2.21,1.79,4,4,4h56c2.21,0,4,-1.79,4,-4v-36c0,-2.21,-1.79,-4,-4,-4h-8v4h8v36h-56v-36h8V38z"/>
+</vector>
